@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "displayName": "Priya Raman",
+    "email": "priya.raman@vaultdesk.example",
+    "role": "admin",
+    "salt": "518ffb3ab418ef1522defd9af5f9948c",
+    "hash": "5298891d41fb105799f310793a245a4ed4b091d46b99ae7d5a563a1aeebf0645",
+    "lastSeen": "2026-12-21T09:11:00Z"
+  },
+  {
+    "id": 2,
+    "username": "alice",
+    "displayName": "Alice Mendez",
+    "email": "alice@vaultdesk.example",
+    "role": "user",
+    "salt": "963b2ebac4c2f86deab6670b7628ee63",
+    "hash": "c116464f33ec34ba424a7fe96adda6cd4f9edca7ab0d24d327a59449342f3d51",
+    "lastSeen": "2026-12-22T09:12:00Z"
+  },
+  {
+    "id": 3,
+    "username": "bob",
+    "displayName": "Bob Okafor",
+    "email": "bob@vaultdesk.example",
+    "role": "user",
+    "salt": "9c2695573fc99cf7ff6e267f6de824e1",
+    "hash": "13b51c7140805c6d596c0c22b5620ef7fdc10a46d96d3779bc6634adfe7f3055",
+    "lastSeen": "2026-12-23T09:13:00Z"
+  },
+  {
+    "id": 4,
+    "username": "carol",
+    "displayName": "Carol Lin",
+    "email": "carol@vaultdesk.example",
+    "role": "auditor",
+    "salt": "8faa5b818ec9f2f603d19f0358b9bc1d",
+    "hash": "015ef464652a6c2196eb95fce8dd9299baf8185e998e4c503e9d85bc3d5370f4",
+    "lastSeen": "2026-12-24T09:14:00Z"
+  },
+  {
+    "id": 5,
+    "username": "deploy-bot",
+    "displayName": "Deploy Bot",
+    "email": null,
+    "role": "user",
+    "salt": "f38644873bf841b149e7274708f524a2",
+    "hash": "b472ee4777e3f103ba0611b4828b6e9f19f8308e9134c98ff1fbd8e897f681d9",
+    "lastSeen": "2026-12-25T09:15:00Z"
+  }
+]
